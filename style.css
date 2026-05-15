@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #2407ff;
+  cursor: default;
+}
+
+#box {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: lawngreen;
+  left: calc(50vw - 50px);
+  top: calc(50vh - 50px);
+}
